@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+.turbo
+.env
+.env.local
+implementation_plan_dnd.md
+implementation_plan.md

@@ -1,0 +1,12 @@
+{
+  "name": "@builder/tsconfig",
+  "version": "0.0.1",
+  "private": true,
+  "files": ["*.json"],
+  "exports": {
+    "./base.json": "./base.json",
+    "./react.json": "./react.json",
+    "./next.json": "./next.json"
+  }
+}
+

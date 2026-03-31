@@ -1,0 +1,12 @@
+{
+  "name": "@builder/manifest-generator", "version": "0.0.1", "private": true,
+  "main": "./src/index.ts", "types": "./src/index.ts",
+  "dependencies": {
+    "@builder/core": "workspace:*",
+    "@builder/plugin-sdk": "workspace:*",
+    "typescript": "^5.5.0"
+  },
+  "devDependencies": {
+    "@builder/tsconfig": "workspace:*"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "@builder/tailwind-engine", "version": "0.0.1", "private": true,
+  "main": "./src/index.ts", "types": "./src/index.ts",
+  "dependencies": { "clsx": "^2.1.0", "tailwind-merge": "^2.3.0" },
+  "devDependencies": { "@builder/tsconfig": "workspace:*", "typescript": "^5.5.0" }
+}

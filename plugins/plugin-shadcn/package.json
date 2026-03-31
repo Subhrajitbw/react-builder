@@ -1,0 +1,6 @@
+{
+  "name": "@builder/plugin-shadcn", "version": "0.0.1", "private": true, "main": "./src/index.ts",
+  "react-builder-plugin": true,
+  "dependencies": { "@builder/plugin-sdk": "workspace:*", "react": "^18.3.0" },
+  "devDependencies": { "@builder/tsconfig": "workspace:*", "@types/react": "^18.3.0", "typescript": "^5.5.0" }
+}
